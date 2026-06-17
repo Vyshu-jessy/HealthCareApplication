@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "841711744604",
+    "firebase_url": "https://fedflaee-default-rtdb.firebaseio.com",
+    "project_id": "fedflaee",
+    "storage_bucket": "fedflaee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:841711744604:android:7669ebd8918ac379025899",
+        "android_client_info": {
+          "package_name": "com.fedflaee.smarthealth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "841711744604-423i9t0gagbnu8pniqk61dehf88g77vr.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1nga0UbUUNWeJEV3EqLNs2-4KWAahB4A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "841711744604-423i9t0gagbnu8pniqk61dehf88g77vr.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

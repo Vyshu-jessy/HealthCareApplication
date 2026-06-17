@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "485130969123",
+    "project_id": "smart-health-c012e",
+    "storage_bucket": "smart-health-c012e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:485130969123:android:b6649f274b153594c69196",
+        "android_client_info": {
+          "package_name": "com.fedflaee.smarthealth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "485130969123-rf1tp5l2n4ncvhe6bj91bhtsgrojr34u.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fedflaee.smarthealth",
+            "certificate_hash": "df91f0a856522fa7484d85f8e98f30182c0c6d6f"
+          }
+        },
+        {
+          "client_id": "485130969123-toigedgdiou9nab7g5slgtqhgvd2rji5.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAncyNCNZVeqcfNn6YzrZzziy-bRbI3iF0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "485130969123-toigedgdiou9nab7g5slgtqhgvd2rji5.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
